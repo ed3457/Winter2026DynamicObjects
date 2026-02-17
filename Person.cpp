@@ -15,3 +15,8 @@ Person::Person(string n)
 
 	setName(n);
 }
+
+Person::Person()
+{
+	setName("Not set yet");
+}

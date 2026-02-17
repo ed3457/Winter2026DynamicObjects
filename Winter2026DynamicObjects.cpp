@@ -3,6 +3,8 @@
 
 #include <iostream>
 using namespace std;
+
+#include "Person.h"
 int main()
 {
     const int size = 10;
@@ -17,6 +19,17 @@ int main()
     delete[] ar1; // deallocate the old array section 
 
     ar1 = new int[size1 + size1];
+
+    Person p1("James"); 
+
+    Person* p2 = new Person("John");
+
+    p1.setName("Jacob");
+
+    p2->setName("Jacob");
+
+  //  (*p2).setName("Jacob");
+
 
 
     
